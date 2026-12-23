@@ -1,12 +1,12 @@
 {
   "mirror": {
-    "mirroredAt": "2026-12-22T20:45:27.175Z",
+    "mirroredAt": "2026-12-23T01:12:59.446Z",
     "source": "https://ixs-market-data.heyjarvis90.workers.dev",
     "repository": "hellojarvis101/ixs-market-data",
     "workerAgeMinutesAtMirror": 0
   },
   "status": "partial",
-  "generatedAt": "2026-12-22T20:45:27.159Z",
+  "generatedAt": "2026-12-23T01:12:59.424Z",
   "asset": {
     "name": "IX Swap",
     "symbol": "IXS",
@@ -64,92 +64,7 @@
     "source": "DexScreener",
     "rawFetch": true,
     "pools": {
-      "uniswapV4": {
-        "chainId": "ethereum",
-        "dexId": "uniswap",
-        "url": "https://dexscreener.com/ethereum/0xd54a5e98dc3d0a90a058d4e46b2db9e7d92dbf50598833035e1f27eac4f23a4f",
-        "pairAddress": "0xd54a5e98dc3d0a90a058d4e46b2db9e7d92dbf50598833035e1f27eac4f23a4f",
-        "labels": [
-          "v4"
-        ],
-        "baseToken": {
-          "address": "0x73d7c860998CA3c01Ce8c808F5577d94d545d1b4",
-          "name": "Ixs Token",
-          "symbol": "IXS"
-        },
-        "quoteToken": {
-          "address": "0x0000000000000000000000000000000000000000",
-          "name": "Ether",
-          "symbol": "ETH"
-        },
-        "priceNative": "0.00001037",
-        "priceUsd": "0.01541",
-        "txns": {
-          "m5": {
-            "buys": 0,
-            "sells": 0
-          },
-          "h1": {
-            "buys": 0,
-            "sells": 0
-          },
-          "h6": {
-            "buys": 0,
-            "sells": 0
-          },
-          "h24": {
-            "buys": 0,
-            "sells": 5
-          }
-        },
-        "volume": {
-          "h24": 924.9
-        },
-        "priceChange": {
-          "h24": -0.07
-        },
-        "liquidity": {
-          "base": 5970669,
-          "quote": 45.09192,
-          "usd": 159022.57
-        },
-        "fdv": 2763401,
-        "marketCap": 2774475,
-        "pairCreatedAt": 1765371959000,
-        "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/02f24e96f0703342119c19a2a78e349cad7bcfeec7977cf90a94469d17cf86db?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/b5bdf70dd4095c80b97caff924def6b111d5a21138c8a51da1c515a0badfae28?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x73d7c860998ca3c01ce8c808f5577d94d545d1b4?timestamp=1797972300000",
-          "websites": [
-            {
-              "url": "https://ixs.finance",
-              "label": "Website"
-            },
-            {
-              "url": "https://www.linkedin.com/company/ixsfinance",
-              "label": "Linkedin"
-            },
-            {
-              "url": "https://www.youtube.com/@ixsfinance",
-              "label": "Youtube"
-            }
-          ],
-          "socials": [
-            {
-              "url": "https://x.com/ixsfinance",
-              "type": "twitter"
-            },
-            {
-              "url": "https://t.me/ixsfinance",
-              "type": "telegram"
-            },
-            {
-              "url": "https://discord.com/invite/KXrGyZQx4t",
-              "type": "discord"
-            }
-          ]
-        }
-      },
+      "uniswapV4": null,
       "uniswapV2": {
         "chainId": "ethereum",
         "dexId": "uniswap",
@@ -168,8 +83,8 @@
           "name": "Wrapped Ether",
           "symbol": "WETH"
         },
-        "priceNative": "0.00001125",
-        "priceUsd": "0.01663",
+        "priceNative": "0.00001123",
+        "priceUsd": "0.01729",
         "txns": {
           "m5": {
             "buys": 0,
@@ -177,37 +92,39 @@
           },
           "h1": {
             "buys": 0,
-            "sells": 0
+            "sells": 1
           },
           "h6": {
-            "buys": 0,
-            "sells": 3
+            "buys": 1,
+            "sells": 4
           },
           "h24": {
-            "buys": 3,
-            "sells": 21
+            "buys": 4,
+            "sells": 19
           }
         },
         "volume": {
-          "h24": 4226.06,
-          "h6": 152.5
+          "h24": 3678.31,
+          "h6": 68.48,
+          "h1": 0.6
         },
         "priceChange": {
-          "h6": -0.32,
-          "h24": 6.71
+          "h1": -0.79,
+          "h6": 3.95,
+          "h24": 12.26
         },
         "liquidity": {
-          "base": 3172071,
-          "quote": 35.7125,
-          "usd": 105545.81
+          "base": 3175059,
+          "quote": 35.679,
+          "usd": 109813.23
         },
-        "fdv": 2982659,
-        "marketCap": 2994612,
+        "fdv": 3100334,
+        "marketCap": 3112758,
         "pairCreatedAt": 1631105969000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/02f24e96f0703342119c19a2a78e349cad7bcfeec7977cf90a94469d17cf86db?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/b5bdf70dd4095c80b97caff924def6b111d5a21138c8a51da1c515a0badfae28?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x73d7c860998ca3c01ce8c808f5577d94d545d1b4?timestamp=1797972300000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x73d7c860998ca3c01ce8c808f5577d94d545d1b4?timestamp=1797988200000",
           "websites": [
             {
               "url": "https://ixs.finance",
